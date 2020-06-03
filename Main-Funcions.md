@@ -1,6 +1,4 @@
-# Main Functions:
-
-###p(text='',rep=None,end='\n')
+### p(text='',rep=None,end='\n')
 p is print!
 But because we use it a lot, we've decided to make it one letter.
 ```python
@@ -9,7 +7,7 @@ Hello World!
 ```
 <br>
 
-###repeat(function,times)
+### repeat(function,times)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Use this function if you want to repeat a function.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **TODO**:&nbsp; Make it be able to get functions with parameter.
 ```python
