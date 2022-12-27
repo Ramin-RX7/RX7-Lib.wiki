@@ -1,5 +1,3 @@
-# Main Functions:
-
 ### p(text='',rep=None,end='\n')
 p is print!
 But because we use it a lot, we've decided to make it one letter.
@@ -7,24 +5,29 @@ But because we use it a lot, we've decided to make it one letter.
 >>> p('Hello World')
 Hello World!
 ```
-<br>
+<br />
+
 
 ### repeat(function,times)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Use this function if you want to repeat a function.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **TODO**:&nbsp; Make it be able to get functions with parameter.
+
+> Use this function if you want to repeat a function.
+> (**TODO**: Make it be able to get functions with parameter.)
+
 ```python
-def print_hello():
-     print('Hello!')
-repeat(print_hello,3)
-
-# Hello!
-# Hello!
-# Hello!
+>>> def print_hello():
+...   print('Hello!')
+>>> repeat(print_hello,3)
+Hello!
+Hello!
+Hello!
 ```
-<br>
+<br />
 
-### rev(object)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Reverse an object. (Even Integers and floats)
+
+### rev(object)  (*Removed since v2.4*)
+
+> Reverse an object. (Even Integers and floats)
+
 ```python
 >>> rev('jack')
 kcaj
@@ -33,19 +36,24 @@ kcaj
 >>> rev(1234)
 4321
 ```
-<br>
+<br />
+
 
 ### read(file)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This can help you to read your file faster.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Returns Content of the File.
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Shorthand for :
-```python
-# With rx7 module:
-content= read('file.txt')
 
-# With Simple Python Syntax:
-open_file= open('file.txt')
-content= open_file.read()
+> This can help you to read your file faster. Returns Content of the File.
+
+```python
+# Normal Python Usage:
+open_file = open('file.txt','r')
+content = open_file.read()
 open_file.close()
+# or
+with open('file.txt','r') as f:
+  content = f.read()
+
+# rx7 method:
+content = read('file.txt')
 ```
 <br>`file.txt`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Hello. I'm Learning Python.<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python Can be More Simple with rx7 Module*
@@ -54,14 +62,17 @@ open_file.close()
 '''Hello. I am Learning Python.
 Python Can be More Simple with rx7 Module'''
 ```
-<br>
+<br />
+
 
 ### write(file,content='',mode='replace',start='')
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; You can Write Whatever You Want To Your File With write Function.
-##### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Parameters:**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file:&nbsp;&nbsp;&nbsp;File you want to change its content.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;content:&nbsp;&nbsp;&nbsp;Content you want to add to file.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mode:&nbsp;&nbsp;&nbsp;Type of writing method. 'continue' for add content to end of the file.   'replace' for overwriting  to file content.
+
+> Write Text to your files.
+
+**Parameters:**
+ - file: File you want to change its content.<br>
+ - content: Content you want to add to file.<br>
+ - mode: Type of writing method. 'continue' for add content to end of the file.   'replace' for overwriting  to file content.
 <br>`file.txt`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Hello. I'm Learning Python.<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python Can be More Simple with rx7 Module*
 ```python
