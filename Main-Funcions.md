@@ -73,8 +73,11 @@ Python Can be More Simple with rx7 Module'''
  - file: File you want to change its content.<br>
  - content: Content you want to add to file.<br>
  - mode: Type of writing method. 'continue' for add content to end of the file.   'replace' for overwriting  to file content.
-<br>`file.txt`<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Hello. I'm Learning Python.<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python Can be More Simple with rx7 Module*
+
+#### "`file.txt`"<br>
+
+> *Hello. I'm Learning Python.<br />Python Can be More Simple with rx7 Module*
+
 ```python
 # mode='replace'
 >>> write('file.txt',content='This is new Content with Replace',mode='replace')
@@ -95,7 +98,63 @@ This is 3rd Content with new line
 # Also you can write this function easier without parameters name:
 #     write('file.txt','This is 3rd Content with new line','continue','\n')
 ```
-<br>
+<br />
+
+
 ### wait(seconds)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Stops Execution For seconds.
+  *(also `sleep`)*
+> Pauses Execution for given duration (in seconds).
+```python
+>>> wait(5)  # Nothing happens for 5 seconds
+>>> 
+```
+<br />
+
+
+### cls()
+  *(also `clear`)*
+
+> Clears terminal output
+```python
+
+```
+<br />
+
+
+### wait_for(button)
+> Wait for button (on keyboard/mouse) to be pressed
+```python
+
+```
+<br />
+
+
+### call_later(function, *args, delay=0.001)
+> calls the function `function` with given arguments in `args` after `delay` seconds
+```python
+>>> def f(): print("Hello")
+>>> call_later(f,delay=3)
+>>> for i in range(4):
+...     print(i)
+...     sleep(1)
+...
+1
+2
+3
+Hello
+4
+```
+<br />
+
+
+### convert_bytes(nom)
+> convert given `nom` from byte to idiomatic byte unit.
+```python
+>>> convert_bytes(6000)
+'5.9 KB'
+>>> convert_bytes(80000)
+'78.1 KB'
+```
+<br />
+
 
